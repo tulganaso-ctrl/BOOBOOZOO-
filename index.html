@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+
+<html lang="mn">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MY WEBSITE</title>
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+
+  background:#f3efe6;
+
+  color:#30251d;
+
+  font-family:Georgia,serif;
+
+}
+
+header{
+
+  background:#263b32;
+
+  color:#fff;
+
+  text-align:center;
+
+  padding:35px 15px;
+
+}
+
+header h1{font-size:34px;letter-spacing:5px}
+
+header p{margin-top:12px;letter-spacing:2px}
+
+nav{
+
+  background:#192b24;
+
+  padding:18px 10px;
+
+  text-align:center;
+
+  position:sticky;
+
+  top:0;
+
+  z-index:10;
+
+}
+
+nav a{
+
+  color:#eee5d2;
+
+  text-decoration:none;
+
+  margin:0 12px;
+
+  font-size:13px;
+
+}
+
+.hero{
+
+  min-height:520px;
+
+  background:
+
+  linear-gradient(#0005,#0007),
+
+  url('https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=1600') center/cover;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  text-align:center;
+
+  color:white;
+
+  padding:30px;
+
+}
+
+.hero h2{font-size:48px;margin-bottom:20px}
+
+.hero p{font-size:17px;line-height:1.8}
+
+section{
+
+  padding:75px 8%;
+
+  text-align:center;
+
+}
+
+.subtitle{
+
+  color:#987b4d;
+
+  letter-spacing:3px;
+
+  font-size:12px;
+
+  margin-bottom:15px;
+
+}
+
+h2{
+
+  font-size:30px;
+
+  margin-bottom:25px;
+
+  color:#344b3d;
+
+}
+
+.description{
+
+  max-width:850px;
+
+  margin:auto;
+
+  line-height:2;
+
+  color:#61574d;
+
+}
+
+.cards{
+
+  display:grid;
+
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+  gap:25px;
+
+  margin-top:40px;
+
+}
+
+.card{
+
+  background:#fffdf8;
+
+  padding:15px;
+
+  border:1px solid #ddd1b9;
+
+}
+
+.card img{
+
+  width:100%;
+
+  height:220px;
+
+  object-fit:cover;
+
+}
+
+.card h3{margin:20px 0 12px;color:#344b3d}
+
+.card p{line-height:1.8;font-size:14px;color:#655b50}
+
+.dark{
+
+  background:#263b32;
+
+  color:white;
+
+}
+
+.dark h2{color:#e8d5a8}
+
+.dark .description{color:#e0d9c9}
+
+.banner{
+
+  min-height:300px;
+
+  background:
+
+  linear-gradient(#0007,#0007),
+
+  url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1500') center/cover;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  color:white;
+
+  font-size:32px;
+
+  letter-spacing:4px;
+
+  text-align:center;
+
+  padding:20px;
+
+}
+
+footer{
+
+  background:#192b24;
+
+  color:#e9dfc9;
+
+  text-align:center;
+
+  padding:40px 15px;
+
+  line-height:2;
+
+}
+
+@media(max-width:600px){
+
+  header h1{font-size:25px}
+
+  .hero h2{font-size:32px}
+
+  nav a{display:inline-block;margin:7px}
+
+  section{padding:55px 6%}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>YOUR WEBSITE</h1>
+
+<p>ТАНЫ ВЕБСАЙТЫН УРИА ҮГ</p>
+
+</header>
+
+<nav>
+
+<a href="#home">НҮҮР</a>
+
+<a href="#history">ТҮҮХ</a>
+
+<a href="#about">ТАНИЛЦУУЛГА</a>
+
+<a href="#structure">БҮТЭЦ</a>
+
+<a href="#gallery">ЗУРГИЙН САН</a>
+
+<a href="#contact">ХОЛБОО БАРИХ</a>
+
+</nav>
+
+<div class="hero" id="home">
+
+<div>
+
+<h2>ТАВТАЙ МОРИЛНО УУ</h2>
+
+<p>Энд өөрийн үндсэн танилцуулга болон уриагаа бичнэ.</p>
+
+</div>
+
+</div>
+
+<section id="history">
+
+<p class="subtitle">OUR HISTORY</p>
+
+<h2>ТҮҮХ БА ҮҮСЭЛ</h2>
+
+<p class="description">
+
+Энд байгууллага, овог, сүм эсвэл өөрийн вебсайтын
+
+түүхэн мэдээллийг дэлгэрэнгүй бичнэ.
+
+</p>
+
+</section>
+
+<div class="banner">
+
+ӨВ СОЁЛ · УЛАМЖЛАЛ · ҮНЭТ ЗҮЙЛ
+
+</div>
+
+<section id="about">
+
+<p class="subtitle">INTRODUCTION</p>
+
+<h2>ЕРӨНХИЙ ТАНИЛЦУУЛГА</h2>
+
+<p class="description">
+
+Энэ хэсэгт үндсэн мэдээллээ оруулна.
+
+</p>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=600">
+
+<h3>НЭГДҮГЭЭР ХЭСЭГ</h3>
+
+<p>Энд тайлбар бичнэ.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=600">
+
+<h3>ХОЁРДУГААР ХЭСЭГ</h3>
+
+<p>Энд тайлбар бичнэ.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=600">
+
+<h3>ГУРАВДУГААР ХЭСЭГ</h3>
+
+<p>Энд тайлбар бичнэ.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="dark" id="structure">
+
+<p class="subtitle">ORGANIZATION</p>
+
+<h2>БҮТЭЦ БА ЗОХИОН БАЙГУУЛАЛТ</h2>
+
+<p class="description">
+
+Энд албан тушаал, цол хэргэм, зохион байгуулалтын
+
+талаарх мэдээллээ оруулна.
+
+</p>
+
+</section>
+
+<section id="gallery">
+
+<p class="subtitle">PHOTO COLLECTION</p>
+
+<h2>ЗУРГИЙН САН</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=600">
+
+<h3>ЗУРГИЙН НЭР</h3>
+
+<p>Зургийн тайлбар.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600">
+
+<h3>ЗУРГИЙН НЭР</h3>
+
+<p>Зургийн тайлбар.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=600">
+
+<h3>ЗУРГИЙН НЭР</h3>
+
+<p>Зургийн тайлбар.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer id="contact">
+
+<h2>YOUR WEBSITE</h2>
+
+<p>Холбоо барих мэдээлэл</p>
+
+<p>© 2026 Бүх эрх хуулиар хамгаалагдсан.</p>
+
+</footer>
+
+</body>
+
+</html>
+photo-1518005020951-eccb494ad742
